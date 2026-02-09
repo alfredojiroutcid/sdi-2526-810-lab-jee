@@ -35,6 +35,8 @@ public class ShoppingCartServlet extends HttpServlet{
             int productConut = cart.get(productKey);
             cart.put(productKey,productConut+1);
         }
+
+        //cart.merge(productKey,1,Integer::sum);
     }
     private String shoppingCartToHtml(Map<String, Integer> cart){
         StringBuilder shopingCartToHtml = new StringBuilder();

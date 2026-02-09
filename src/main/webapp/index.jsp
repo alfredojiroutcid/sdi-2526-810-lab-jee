@@ -12,7 +12,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
     </script>
 </head>
-
 <body>
 <jsp:useBean id="counter" class="com.uniovi.sdi.Counter" scope="application"/>
 <jsp:setProperty name="counter" property="increase" value="1"/>
@@ -31,6 +30,9 @@
             </li>
             <li class="nav-item">
                 <a class="nav-link" href="admin.jsp">Administrar productos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./products">Productos</a>
             </li>
         </ul>
         <!-- Alineado a la derecha -->
