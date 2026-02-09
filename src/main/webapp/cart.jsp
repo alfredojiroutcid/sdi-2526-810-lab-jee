@@ -25,7 +25,7 @@ sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="a
 <jsp:setProperty name="counter" property="increase" value="1"/>
 
 <!-- Barra de Navegación superior -->
-<<!-- Barra de Navegación superior -->
+<!-- Barra de Navegación superior -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="collapse navbar-collapse" id="my-navbarColor02">
         <ul class="navbar-nav me-auto">
@@ -56,6 +56,7 @@ sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="a
         <c:forEach var="item" items="${selectedItems}">
             <tr>
                 <li>${item.key} - ${item.value} </li>
+                <a href="RemoveFromShoppingCart?product=${item.key}">Eliminar unidad</a>
             </tr>
         </c:forEach>
     </ul>
